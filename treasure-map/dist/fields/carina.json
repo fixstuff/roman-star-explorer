@@ -1,0 +1,44 @@
+[
+  {
+    "id": "carina-1",
+    "title": "The blue hollow",
+    "object": "Visual landmark \u00b7 not catalog-matched",
+    "kind": "Visual feature",
+    "status": "Visual feature",
+    "x": 20800,
+    "y": 17600,
+    "size": 11520,
+    "description": "A pale blue opening sits between brighter curved boundaries. The colors belong to the processed Roman image.",
+    "question": "Trace the rim. Where does the texture change most abruptly?",
+    "image": "assets/fields/carina-1.jpg",
+    "source": "https://science.nasa.gov/asset/roman/carina-nebula-complex/"
+  },
+  {
+    "id": "carina-2",
+    "title": "A jagged boundary",
+    "object": "Visual landmark \u00b7 not catalog-matched",
+    "kind": "Visual feature",
+    "status": "Visual feature",
+    "x": 26720,
+    "y": 16096,
+    "size": 7680,
+    "description": "A dark, irregular band cuts across the transition between blue and warmer-colored structure.",
+    "question": "Do the darkest edges stay continuous when you zoom in?",
+    "image": "assets/fields/carina-2.jpg",
+    "source": "https://science.nasa.gov/asset/roman/carina-nebula-complex/"
+  },
+  {
+    "id": "carina-3",
+    "title": "A branching silhouette",
+    "object": "Visual landmark \u00b7 not catalog-matched",
+    "kind": "Visual feature",
+    "status": "Visual feature",
+    "x": 11424,
+    "y": 17600,
+    "size": 6720,
+    "description": "Branch-like dark shapes stand out against a brighter patch on the left.",
+    "question": "Compare the narrow branches with the surrounding bright points.",
+    "image": "assets/fields/carina-3.jpg",
+    "source": "https://science.nasa.gov/asset/roman/carina-nebula-complex/"
+  }
+]

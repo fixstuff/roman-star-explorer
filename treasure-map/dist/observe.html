@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b101b"><title>From your eyes to orbit · Roman</title>
+  <link rel="stylesheet" href="observe.css"><script src="observe.js" defer></script>
+</head>
+<body>
+<header><a class="back" href="index.html">← Treasure map</a><span class="brand">ROMAN FIELD NOTES</span><button id="method-open">How this works</button></header>
+<main>
+  <div class="heading"><div><span class="eyebrow">ONE PATCH OF SKY. MORE WAYS TO SEE.</span><h1>From your eyes to orbit.</h1></div><p>A faint cloud becomes a crowded galaxy.<br>Slide through the observing milestones.</p></div>
+  <div class="workspace">
+    <section class="scene" aria-label="Observing comparison">
+      <canvas id="sky" role="img" aria-label="Illustrative night sky with the Roman Large Magellanic Cloud field"></canvas>
+      <div class="scene-top"><span id="scene-label">ILLUSTRATIVE NIGHT SKY</span><div class="segmented" aria-label="View framing"><button id="sky-mode" aria-pressed="true">Sky journey</button><button id="detail-mode" aria-pressed="false">Fixed close-up</button></div></div>
+      <div id="loading" role="status">Opening your local image…</div>
+      <div class="scene-bottom"><div><strong id="scene-title">A small patch in a big sky</strong><span id="scene-note">Synthetic stars and horizon · real image inside the marked field</span></div><button id="original" aria-pressed="false">Compare original</button></div>
+    </section>
+    <aside>
+      <span class="eyebrow" id="stage-kicker">01 / UNAIDED EYE</span><h2 id="stage-title">Naked eye</h2>
+      <p id="stage-description"></p>
+      <div class="metric"><span id="resolution-label">Illustrative angular detail</span><strong id="resolution">60″</strong><small id="resolution-note">Smaller angles mean finer detail.</small></div>
+      <div id="source-limit" class="limit" hidden>Hubble reference only. This Roman image cannot supply Hubble’s finest visible-light detail. No extra structure is generated.</div>
+      <label class="target-label" for="target">Where shall we look?</label><select id="target"><option value="snow-globe">NGC 1916 · crowded star cluster</option><option value="background">The background galaxy pair</option><option value="s-nebula">The S-shaped nebula</option></select>
+      <p class="look" id="target-note"></p>
+      <label class="check"><input type="checkbox" id="color" checked> Roman colors at camera milestones</label>
+      <p class="honesty">A resolution illustration, not a prediction of what your eye detects. Brightness, exposure, infrared response, and sky conditions are not calibrated.</p>
+    </aside>
+  </div>
+  <section class="slider-panel" aria-label="Observing milestones">
+    <div class="slider-caption"><label for="instrument">Your observing power</label><span id="slider-value" aria-live="polite">Naked eye</span></div>
+    <input id="instrument" type="range" min="0" max="500" step="1" value="0" aria-label="Observing milestone" aria-valuetext="Naked eye">
+    <div class="milestones"><button data-stage="0" aria-pressed="true"><b>Eye</b><span>60″</span></button><button data-stage="1" aria-pressed="false"><b>Binoculars</b><span>10× · ~6″</span></button><button data-stage="2" aria-pressed="false"><b>Backyard scope</b><span>~2″</span></button><button data-stage="3" aria-pressed="false"><b>Big ground scope</b><span>~0.8″</span></button><button data-stage="4" aria-pressed="false"><b>Roman image</b><span>Source limit</span></button><button data-stage="5" aria-pressed="false"><b>Hubble</b><span>0.05″ reference</span></button></div>
+    <p class="tip">Start with the sky journey. Switch to a fixed close-up to compare the same framing. The Hubble step stops at the detail available in this image.</p>
+  </section>
+  <section class="context"><div><h3>Can we see this from Earth?</h3><p>Yes, assuming a clear view and dark skies. The LMC is visible as a diffuse cloud; its stars mostly merge together to the eye. This image covers only part of the galaxy’s central bar.</p></div><div><h3>How big is this patch?</h3><p>About <strong>1.6° × 0.95°</strong> on the sky—roughly <strong>three full Moons across</strong>. The Moon circle in the sky view is a size reference, not a second observation.</p></div><div><h3>Why isn’t bigger always sharper?</h3><p>Earth’s atmosphere blurs images. A large telescope collects more light, but needs good seeing or adaptive optics to resolve very fine detail. Exposure and wavelength matter too.</p></div></section>
+</main>
+<footer>Runs locally · Comparison images served locally · NASA / STScI / Caltech-IPAC <button id="sources-open">Sources & assumptions</button></footer>
+<dialog id="method"><h2>Real image. Illustrative observing.</h2>
+<p>This tool starts with your Roman TIFF and locally stored crops. It smooths the processed image to demonstrate different <strong>angular-detail scales</strong>. It does not simulate calibrated optical observations or calculate which objects you could detect.</p>
+<ul><li><strong>Eye: 60 arcseconds.</strong> A representative bright-target eye resolution; faint-sky performance can be worse.</li><li><strong>10× binoculars: 6 arcseconds.</strong> Eye resolution divided by magnification—an idealized illustration, not a guaranteed binocular limit.</li><li><strong>Backyard telescope: 2 arcseconds.</strong> A chosen example under atmospheric seeing, not a particular aperture.</li><li><strong>Big ground telescope: 0.8 arcseconds.</strong> An illustrative good-site, seeing-limited photograph. Adaptive optics can do better.</li><li><strong>Roman:</strong> The original image is retained. Its approximate sampling is 96 arcminutes / 52,205 pixels ≈ 0.110 arcseconds per pixel. We use two pixels (≈0.22″) as a conservative illustration floor, not a measured point-spread function.</li><li><strong>Hubble: 0.05 arcseconds.</strong> A visible-light reference. This is beyond what can be reconstructed from this Roman picture, so the displayed image stays at the source limit. Hubble is not always sharper at every wavelength.</li></ul>
+<p>Intermediate settings interpolate angular scales logarithmically. Extra Gaussian smoothing uses an approximate two-pixel source floor; smoothing a color-stretched release image is not a physical telescope simulation. Eye and binocular views are grayscale. Camera stages can retain Roman’s assigned infrared colors; they are not optical colors from those instruments. Roman diffraction spikes remain image artifacts.</p>
+<p><strong>Sky journey</strong> changes framing to make the progression easy to follow; its on-screen angular width is shown. These are presentation choices, not instrument field-of-view specifications. The horizon and stars outside the image are fictional. The rest of the LMC is not reconstructed outside the marked Roman field. <strong>Fixed close-up</strong> enlarges the same region at every setting, including the naked-eye blur; it is a digital enlargement, not a naked-eye sky size. The overview is reduced to 2,000 pixels; fine-detail comparisons use full-resolution TIFF cutouts.</p>
+<p><a href="https://science.nasa.gov/asset/roman/large-magellanic-cloud/" target="_blank" rel="noopener">NASA: image, angular dimensions, filters and credits</a><br><a href="https://science.nasa.gov/mission/hubble/multimedia/hubble-glossary/" target="_blank" rel="noopener">NASA: eye resolution and Moon angular size</a><br><a href="https://science.nasa.gov/mission/hubble/observatory/design/optics/" target="_blank" rel="noopener">NASA: Hubble’s visible-light resolution</a><br><a href="https://www.eso.org/sci/facilities/paranal/instruments/muse/overview.html" target="_blank" rel="noopener">ESO: seeing example and adaptive optics</a><br><a href="https://skyandtelescope.org/astronomy-resources/astronomy-questions-answers/why-are-the-large-and-small-magellanic-clouds-not-listed-among-the-caldwell-objects/" target="_blank" rel="noopener">Sky & Telescope: naked-eye LMC and binocular bar</a></p>
+<button id="method-close">Back to the sky</button></dialog>
+</body></html>

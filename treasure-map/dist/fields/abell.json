@@ -1,0 +1,44 @@
+[
+  {
+    "id": "abell-1",
+    "title": "A crowded gathering",
+    "object": "Visual landmark \u00b7 not catalog-matched",
+    "kind": "Visual feature",
+    "status": "Visual feature",
+    "x": 16000,
+    "y": 6848,
+    "size": 3840,
+    "description": "Several rounded, extended patches sit close together near the center of the field.",
+    "question": "Compare their shapes and look for overlapping light.",
+    "image": "assets/fields/abell-1.jpg",
+    "source": "https://science.nasa.gov/asset/roman/abell-3128/"
+  },
+  {
+    "id": "abell-2",
+    "title": "An elongated island",
+    "object": "Visual landmark \u00b7 not catalog-matched",
+    "kind": "Visual feature",
+    "status": "Visual feature",
+    "x": 17968,
+    "y": 4736,
+    "size": 3040,
+    "description": "An elongated luminous patch contrasts with nearby point-like sources.",
+    "question": "Can you distinguish a smooth halo from a compact center?",
+    "image": "assets/fields/abell-2.jpg",
+    "source": "https://science.nasa.gov/asset/roman/abell-3128/"
+  },
+  {
+    "id": "abell-3",
+    "title": "Different shapes, same field",
+    "object": "Visual landmark \u00b7 not catalog-matched",
+    "kind": "Visual feature",
+    "status": "Visual feature",
+    "x": 12480,
+    "y": 10960,
+    "size": 3360,
+    "description": "Extended, oval patches share the field with small sharp points. Appearance alone does not establish distance.",
+    "question": "Which objects are resolved, and which remain point-like?",
+    "image": "assets/fields/abell-3.jpg",
+    "source": "https://science.nasa.gov/asset/roman/abell-3128/"
+  }
+]

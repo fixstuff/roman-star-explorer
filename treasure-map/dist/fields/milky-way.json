@@ -1,0 +1,44 @@
+[
+  {
+    "id": "milky-way-1",
+    "title": "The golden concentration",
+    "object": "Visual landmark \u00b7 not catalog-matched",
+    "kind": "Visual feature",
+    "status": "Visual feature",
+    "x": 38400,
+    "y": 67200,
+    "size": 24320,
+    "description": "A warm-colored concentration glows among dark structures and a crowded field of stars.",
+    "question": "Follow the narrow features around the brightest part.",
+    "image": "assets/fields/milky-way-1.jpg",
+    "source": "https://science.nasa.gov/asset/roman/galactic-center/"
+  },
+  {
+    "id": "milky-way-2",
+    "title": "A branching dark network",
+    "object": "Visual landmark \u00b7 not catalog-matched",
+    "kind": "Visual feature",
+    "status": "Visual feature",
+    "x": 56320,
+    "y": 40960,
+    "size": 21120,
+    "description": "A branching, dark pattern stands out against a dense background of light.",
+    "question": "Where are the boundaries sharp, and where do they become diffuse?",
+    "image": "assets/fields/milky-way-2.jpg",
+    "source": "https://science.nasa.gov/asset/roman/galactic-center/"
+  },
+  {
+    "id": "milky-way-3",
+    "title": "Dark lanes through starlight",
+    "object": "Visual landmark \u00b7 not catalog-matched",
+    "kind": "Visual feature",
+    "status": "Visual feature",
+    "x": 79360,
+    "y": 70400,
+    "size": 19200,
+    "description": "Irregular dark lanes divide the dense stellar texture into neighboring patches.",
+    "question": "Compare the apparent star density on either side of a lane.",
+    "image": "assets/fields/milky-way-3.jpg",
+    "source": "https://science.nasa.gov/asset/roman/galactic-center/"
+  }
+]

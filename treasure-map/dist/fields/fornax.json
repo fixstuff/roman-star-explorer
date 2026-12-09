@@ -1,0 +1,44 @@
+[
+  {
+    "id": "fornax-1",
+    "title": "The luminous core",
+    "object": "Visual landmark \u00b7 not catalog-matched",
+    "kind": "Visual feature",
+    "status": "Visual feature",
+    "x": 14160,
+    "y": 9120,
+    "size": 5120,
+    "description": "A concentrated central glow spreads into a much broader, softer envelope.",
+    "question": "How does the brightness and texture change away from the center?",
+    "image": "assets/fields/fornax-1.jpg",
+    "source": "https://science.nasa.gov/asset/roman/fornax-a/"
+  },
+  {
+    "id": "fornax-2",
+    "title": "The smaller neighboring glow",
+    "object": "Visual landmark \u00b7 not catalog-matched",
+    "kind": "Visual feature",
+    "status": "Visual feature",
+    "x": 11104,
+    "y": 7520,
+    "size": 2880,
+    "description": "A smaller rounded object, with a bright center and faint surrounding structure, lies to the upper left of the main glow.",
+    "question": "Compare its outline with the much larger galaxy beside it.",
+    "image": "assets/fields/fornax-2.jpg",
+    "source": "https://science.nasa.gov/asset/roman/fornax-a/"
+  },
+  {
+    "id": "fornax-3",
+    "title": "Faint outer structure",
+    "object": "Visual landmark \u00b7 not catalog-matched",
+    "kind": "Visual feature",
+    "status": "Visual feature",
+    "x": 17280,
+    "y": 6560,
+    "size": 7200,
+    "description": "Very low-contrast, extended structures appear around the upper-right side of the central galaxy.",
+    "question": "Follow the faint boundaries outward; which survive close inspection?",
+    "image": "assets/fields/fornax-3.jpg",
+    "source": "https://science.nasa.gov/asset/roman/fornax-a/"
+  }
+]

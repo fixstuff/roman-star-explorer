@@ -1,0 +1,44 @@
+[
+  {
+    "id": "orion-1",
+    "title": "The brilliant central glow",
+    "object": "Visual landmark \u00b7 not catalog-matched",
+    "kind": "Visual feature",
+    "status": "Visual feature",
+    "x": 28320,
+    "y": 28704,
+    "size": 12800,
+    "description": "The brightest region fans outward into blue-white and lavender structure.",
+    "question": "Find the small-scale ridges within the bright surrounding glow.",
+    "image": "assets/fields/orion-1.jpg",
+    "source": "https://science.nasa.gov/asset/roman/orion-nebula/"
+  },
+  {
+    "id": "orion-2",
+    "title": "A blue northern pocket",
+    "object": "Visual landmark \u00b7 not catalog-matched",
+    "kind": "Visual feature",
+    "status": "Visual feature",
+    "x": 37760,
+    "y": 11200,
+    "size": 11200,
+    "description": "A blue-violet pocket contains several bright points above the main nebula.",
+    "question": "Compare the interior with the warmer-colored boundary around it.",
+    "image": "assets/fields/orion-2.jpg",
+    "source": "https://science.nasa.gov/asset/roman/orion-nebula/"
+  },
+  {
+    "id": "orion-3",
+    "title": "A chain of warm knots",
+    "object": "Visual landmark \u00b7 not catalog-matched",
+    "kind": "Visual feature",
+    "status": "Visual feature",
+    "x": 34560,
+    "y": 17600,
+    "size": 9600,
+    "description": "Small orange-red concentrations form an irregular chain between larger structures.",
+    "question": "Does each knot look like a point, an extended patch, or a mixture?",
+    "image": "assets/fields/orion-3.jpg",
+    "source": "https://science.nasa.gov/asset/roman/orion-nebula/"
+  }
+]

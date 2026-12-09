@@ -1,0 +1,28 @@
+# Science data are obtained from the linked archives, not committed.
+*.tif
+*.tiff
+*.asdf
+*.fits
+*.fit
+*.fz
+*.part
+*.invalid
+.venv*/
+__pycache__/
+*.pyc
+.env
+.env.*
+.openai/
+.sites-runtime/
+*.log
+*.pid
+.download.lock
+spectroscopy/abell_3128/calibrated/
+spectroscopy/abell_3128/previews/
+spectroscopy/abell_3128/full_download_*.json
+spectroscopy/abell_3128/full_selected_downloads.csv
+spectroscopy/abell_3128/FULL_DATASET.txt
+.DS_Store
+
+# Personal bookmark exports
+roman-*-my-finds.json

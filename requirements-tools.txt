@@ -1,0 +1,7 @@
+# Optional asset regeneration and spectroscopy tools. Not needed to view the app.
+numpy>=2,<3
+Pillow>=12,<14
+requests>=2.32,<3
+asdf>=5,<7
+astropy>=7,<9
+lz4>=4,<5

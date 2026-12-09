@@ -1,0 +1,122 @@
+[
+  {
+    "id": "s-nebula",
+    "title": "The violet S",
+    "object": "LHA 120-N 119",
+    "kind": "Nebula",
+    "status": "Known object",
+    "size": 6200,
+    "description": "Trace the curved, violet-emitting gas and the darker spaces between its arcs. NASA identifies this S-shaped feature as a star-forming emission nebula.",
+    "question": "Which edges are sharp, and which dissolve into the surrounding star field?",
+    "x": 35760,
+    "y": 22190,
+    "image": "assets/s-nebula.jpg",
+    "source": "https://science.nasa.gov/asset/roman/large-magellanic-cloud/",
+    "origin": {
+      "x": 32660,
+      "y": 19090,
+      "width": 6200,
+      "height": 6200
+    }
+  },
+  {
+    "id": "snow-globe",
+    "title": "A stellar snow globe",
+    "object": "NGC 1916",
+    "kind": "Cluster",
+    "status": "Known object",
+    "size": 2000,
+    "description": "A compact concentration of stars just left of the S-shaped nebula. NASA identifies this cluster as NGC 1916.",
+    "question": "Watch the star density increase toward the center. Can you still distinguish individual points?",
+    "x": 30331,
+    "y": 22921,
+    "image": "assets/snow-globe.jpg",
+    "source": "https://science.nasa.gov/asset/roman/large-magellanic-cloud/",
+    "origin": {
+      "x": 29331,
+      "y": 21921,
+      "width": 2000,
+      "height": 2000
+    }
+  },
+  {
+    "id": "background",
+    "title": "Beyond the star field",
+    "object": "Background galaxy pair",
+    "kind": "Galaxies",
+    "status": "Known object",
+    "size": 2300,
+    "description": "Two extended galaxies sit behind the LMC stars. NASA identifies this pair as ESO 56-104 and LEDA 3696977. Their soft, extended shapes stand out from the foreground points.",
+    "question": "Compare the smooth galaxy light with the sharp stars scattered across it.",
+    "x": 15635,
+    "y": 20311,
+    "image": "assets/background.jpg",
+    "source": "https://science.nasa.gov/asset/roman/large-magellanic-cloud/",
+    "origin": {
+      "x": 14485,
+      "y": 19161,
+      "width": 2300,
+      "height": 2300
+    }
+  },
+  {
+    "id": "blue-knot",
+    "title": "A blue-white knot",
+    "object": "Visual candidate \u00b7 identification pending",
+    "kind": "Candidate",
+    "status": "Visual candidate",
+    "size": 1800,
+    "description": "A compact blue-white patch caught our eye in the overview. Its appearance makes it worth inspecting, but this map does not assign it a catalog identity or physical interpretation.",
+    "question": "Is the patch made of distinct stars, diffuse light, or a mixture?",
+    "x": 13678,
+    "y": 5482,
+    "image": "assets/blue-knot.jpg",
+    "source": "https://science.nasa.gov/asset/roman/large-magellanic-cloud/",
+    "origin": {
+      "x": 12778,
+      "y": 4582,
+      "width": 1800,
+      "height": 1800
+    }
+  },
+  {
+    "id": "compact-knot",
+    "title": "A crowded little island",
+    "object": "Visual candidate \u00b7 identification pending",
+    "kind": "Candidate",
+    "status": "Visual candidate",
+    "size": 1800,
+    "description": "This localized concentration looks different from the surrounding field. It is a visual lead selected by inspection, not a new discovery or a confirmed cluster.",
+    "question": "Look at its boundary and compare the concentration with a nearby region.",
+    "x": 11694,
+    "y": 17361,
+    "image": "assets/compact-knot.jpg",
+    "source": "https://science.nasa.gov/asset/roman/large-magellanic-cloud/",
+    "origin": {
+      "x": 10794,
+      "y": 16461,
+      "width": 1800,
+      "height": 1800
+    }
+  },
+  {
+    "id": "gold-star",
+    "title": "Spikes in the starlight",
+    "object": "Bright star \u00b7 optical pattern",
+    "kind": "Star field",
+    "status": "Visual feature",
+    "size": 2200,
+    "description": "A bright golden point with a striking pattern of spikes. Diffraction spikes are produced by the telescope optics; they are not jets coming out of the star.",
+    "question": "Compare the spike directions with those around other bright stars.",
+    "x": 8379,
+    "y": 9999,
+    "image": "assets/gold-star.jpg",
+    "source": "https://science.nasa.gov/asset/roman/large-magellanic-cloud/",
+    "origin": {
+      "x": 7279,
+      "y": 8899,
+      "width": 2200,
+      "height": 2200
+    }
+  }
+]
